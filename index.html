@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Card + Theme Switcher + Menu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 1️⃣ HEADER NAVIGATION -->
+  <header>
+    <nav>
+      <ul class="menu">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 2️⃣ PROFILE CARD -->
+  <section class="profile-card">
+    <img src="images/download.jpg" alt="Profile Photo" class="profile-photo" />
+    <h2 class="name">Elene Kacheishvili</h2>
+    <h3 class="title">Front-End Developer</h3>
+  </section>
+
+  <!-- 3️⃣ SKILLS LIST -->
+  <section class="skills">
+    <h3>My Skills</h3>
+    <ul>
+      <li>HTML & CSS</li>
+      <li>JavaScript</li>
+      <li>UI/UX Design</li>
+    </ul>
+  </section>
+
+  <!-- 4️⃣ DARK/LIGHT MODE SWITCH -->
+  <div class="switch-container">
+    <input type="checkbox" id="mode-toggle" />
+    <label for="mode-toggle" class="switch"></label>
+  </div>
+
+  <!-- 5️⃣ BUTTON WITH TOOLTIP -->
+  <button class="follow-btn">Follow</button>
+
+</body>
+</html>
